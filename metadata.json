@@ -1,0 +1,6 @@
+{
+  "name": "Boobk Standardized Testing System",
+  "description": "Professional secure assessment and adaptive examination platform featuring biometric candidate verification, academic integrity agreements, multi-format question rendering, live proctoring, and official university score transcript generation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
